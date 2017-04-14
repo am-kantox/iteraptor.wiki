@@ -1,7 +1,7 @@
-[Q at SO](http://stackoverflow.com/questions/43407061/ruby-remove-hash-item-by-comparison-recursive)
+### [Q at SO](http://stackoverflow.com/questions/43407061/ruby-remove-hash-item-by-comparison-recursive)
 
 > Let say I have 2 different hashes
->
+
 ```ruby
 a = {
   :key1 => "hello 1",
@@ -29,9 +29,8 @@ b = {
 }
 ```
 > How can I process b to remove keys, recursively, that are missing from a? (Assuming that b already include all the keys from a).
-
 > The desired output:
->
+
 ```ruby
 b = {
   :key1 => "world 1",
@@ -46,7 +45,8 @@ b = {
 ```
 
 ---
- 
+### Answer
+
 ```ruby
 keys = a.cada.to_a.map(&:first)
 b.mapa { |parent, (k, v)| keys.include?(parent.to_s) ? [k, v] : nil }
