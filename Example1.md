@@ -50,5 +50,12 @@ b = {
 ```ruby
 keys = a.cada.to_a.map(&:first)
 b.mapa { |parent, (k, v)| keys.include?(parent.to_s) ? [k, v] : nil }
-#⇒ {:key1=>"world 1", :key2=>{:key2b=>{:key2bb=>"world 2b"}, :key2c=>"world 2a"}, :key4=>"world 4"}
+#⇒ {
+#    :key1 => "world 1",
+#    :key2 => {
+#      :key2b => {:key2bb=>"world 2b"},
+#      :key2c => "world 2a"
+#    },
+#    :key4=>"world 4"
+# }
 ```
